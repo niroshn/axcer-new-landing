@@ -1,0 +1,85 @@
+{
+  "site": {
+    "title": "Axcer - Your AI Automation Partner.",
+    "description": "We automate your SEO, content, lead gen, outreach, and workflows—so your team can focus on growth.",
+    "tagline": "Automate What Slows You Down.",
+    "taglineSeparator": "",
+    "baseUrl": "https://axcer-astro.netlify.app",
+    "logo": "/images/logo.svg",
+    "logoText": "Axcer",
+    "logoWidth": "2rem",
+    "logoHeight": "2rem",
+    "trailingSlash": true,
+    "favicon": {
+      "path": "/images/favicons",
+      "image": "/images/logo.svg"
+    }
+  },
+  "seo": {
+    "author": "Getastrothemes",
+    "keywords": [
+      "saas astro theme",
+      "saas business astro theme",
+      "startup astro theme"
+    ],
+    "robots": "index, follow",
+    "robotsTxt": {
+      "enable": true,
+      "disallow": []
+    },
+    "sitemap": {
+      "enable": true,
+      "exclude": []
+    }
+  },
+  "settings": {
+    "blogFolder": "blog",
+    "integrationFolder": "integration",
+    "careerFolder": "career",
+    "pagination": 6,
+    "stickyHeader": true,
+    "contactFormAction": "https://formsubmit.co/temp.gats@gmail.com",
+    "contactFormProvider": "formsubmit.co",
+    "brandName": "axcer",
+    "footerDescription": "",
+    "copyright": {
+      "enable": true,
+      "text": ""
+    },
+    "subscription": {
+      "enable": true,
+      "title": "",
+      "formAction": "https://gmail.us11.list-manage.com/subscribe/post?u=d870b06d86c16269e4b1f9b39&amp;id=12cf0c6ac2&amp;f_id=007e61e1f0"
+    },
+    "multilingual": {
+      "enable": true,
+      "defaultLanguage": "en",
+      "disableLanguages": [],
+      "showDefaultLangInUrl": false
+    },
+    "navigationButton": {
+      "enable": true,
+      "label": "",
+      "url": "/contact/"
+    },
+    "markup": {
+      "tableOfContents": {
+        "enable": true,
+        "expanded": true,
+        "endLevel": 5,
+        "ordered": false,
+        "startLevel": 1
+      }
+    }
+  },
+  "opengraph": {
+    "image": "/images/og-image.jpg",
+    "ogLocale": "en_US",
+    "ogType": "website",
+    "twitter": "",
+    "twitterCard": "summary_large_image"
+  },
+  "head": {
+    "content": "  <script defer src=\"/umami.is.js\" data-website-id=\"\"></script>\n  "
+  }
+}
